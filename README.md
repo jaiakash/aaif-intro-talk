@@ -1,6 +1,6 @@
 # Introduction to AAIF: talk slides
 
-A 7-slide React deck for the "Introduction to Agentic AI Foundation (AAIF)" talk at
+An 8-slide React deck for the "Introduction to Agentic AI Foundation (AAIF)" talk at
 AAIF Hyderabad #2 (AAIF × CNCF), 19 Dec 2026. The theme follows aaif.io.
 
 ## Run
@@ -21,7 +21,7 @@ Everything (fonts, logos, images) is bundled locally, so it works without venue 
 
 ## Edit
 
-- `src/speaker.js`: your bio, photo and links for the "About me" slide
+- `src/speaker.js`: your bio, photo, links and website QR, plus the co-organizers slide
 - `src/slides.jsx`: all slide content
 - `src/index.css`: theme
 
