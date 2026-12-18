@@ -623,9 +623,15 @@ function ThanksSlide(props) {
             <span>
               <Arrow /> aaif.io/events
             </span>
-            <span>
-              <Arrow /> {speaker.links[1].value}
+          </div>
+          <div className="host">
+            <span className="host__logo">
+              <img src={asset('logos/f5.svg')} alt="F5" />
             </span>
+            <div>
+              <b>Thank you, F5</b>
+              <span>for the venue, and for the lunch coming up later</span>
+            </div>
           </div>
         </div>
         <div className="qr">
