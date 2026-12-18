@@ -39,7 +39,7 @@ export const coOrganizers = [
   },
   {
     name: 'Jayant Acharya',
-    photo: 'img/jayant.jpg',
+    photo: 'img/jayant-portrait.jpg',
     bio: 'Software engineer and community builder',
     links: [
       { label: 'LinkedIn', value: 'in/JayantAcharya' },
