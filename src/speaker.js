@@ -2,7 +2,7 @@
 // `logo` is optional and points at a file in public/logos.
 export const speaker = {
   name: 'Akash Jaiswal',
-  photo: '/img/akash.jpg',
+  photo: 'img/akash.jpg',
   role: 'AAIF Ambassador',
   handle: '@jaiakash',
   highlights: [

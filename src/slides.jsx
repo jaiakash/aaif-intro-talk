@@ -1,6 +1,9 @@
 import { QRCodeSVG } from 'qrcode.react'
 import { speaker, event } from './speaker.js'
 
+// Public files resolve against the deploy base, so the deck works under a GitHub Pages subpath.
+const asset = (path) => `${import.meta.env.BASE_URL}${path}`
+
 /* ---------- shared pieces ---------- */
 
 function Chrome({ dark, index, total, children }) {
@@ -9,7 +12,7 @@ function Chrome({ dark, index, total, children }) {
       <header className="topbar">
         <img
           className="topbar__logo"
-          src={dark ? '/logos/aaif-white.svg' : '/logos/aaif.svg'}
+          src={asset(dark ? 'logos/aaif-white.svg' : 'logos/aaif.svg')}
           alt="Agentic AI Foundation"
         />
         <span className="topbar__lf">
@@ -41,7 +44,7 @@ const Arrow = () => (
 function TitleSlide(props) {
   return (
     <Chrome dark {...props}>
-      <img className="bg bg--swirl" src="/img/swirl.png" alt="" />
+      <img className="bg bg--swirl" src={asset('img/swirl.png')} alt="" />
       <div className="title">
         <div className="pill">
           <span className="pill__tag">TODAY</span>
@@ -50,7 +53,7 @@ function TitleSlide(props) {
         <h1 className="title__aaif">AAIF</h1>
         <p className="title__sub">Introduction to the Agentic AI Foundation</p>
         <div className="title__speaker">
-          <img src={speaker.photo} alt="" />
+          <img src={asset(speaker.photo)} alt="" />
           <div>
             <strong>{speaker.name}</strong>
             <span>{speaker.role}</span>
@@ -68,7 +71,7 @@ function AboutSlide(props) {
     <Chrome {...props}>
       <div className="about">
         <div className="about__photo">
-          <img src={speaker.photo} alt={speaker.name} />
+          <img src={asset(speaker.photo)} alt={speaker.name} />
         </div>
         <div className="about__body">
           <Eyebrow>About me</Eyebrow>
@@ -81,7 +84,7 @@ function AboutSlide(props) {
             {speaker.highlights.map((h) => (
               <li key={h.text}>
                 {h.logo ? (
-                  <img src={`/logos/${h.logo}`} alt="" />
+                  <img src={asset(`logos/${h.logo}`)} alt="" />
                 ) : (
                   <span className="highlights__dot" />
                 )}
@@ -164,7 +167,7 @@ function WhySlide(props) {
             <div className="why__chips">
               {founders.map((f) => (
                 <span key={f.name} className="chip chip--logo">
-                  <img src={`/logos/${f.logo}`} alt="" />
+                  <img src={asset(`logos/${f.logo}`)} alt="" />
                   {f.name}
                 </span>
               ))}
@@ -208,7 +211,7 @@ function ProjectsSlide(props) {
           {projects.map((p) => (
             <div className="proj" key={p.name}>
               <div className="proj__top">
-                <img src={`/logos/${p.logo}`} alt="" />
+                <img src={asset(`logos/${p.logo}`)} alt="" />
                 <span className="chip chip--sm">{p.tag}</span>
               </div>
               <h3>{p.name}</h3>
@@ -260,7 +263,7 @@ const nextUp = [
 function InvolvedSlide(props) {
   return (
     <Chrome {...props}>
-      <img className="bg bg--soft" src="/img/hero-bg.jpg" alt="" />
+      <img className="bg bg--soft" src={asset('img/hero-bg.jpg')} alt="" />
       <div className="involved">
         <Eyebrow>Get involved · new contributors welcome</Eyebrow>
         <h2 className="h-lg">
@@ -325,13 +328,13 @@ function EventsSlide(props) {
 
         <div className="events__body">
           <div className="feature">
-            <img className="feature__img" src="/img/agntcon-sf.png" alt="" />
+            <img className="feature__img" src={asset('img/agntcon-sf.png')} alt="" />
             <div className="feature__shade" />
             <div className="feature__content">
               <span className="pill pill--dark">
                 <span className="pill__tag">FLAGSHIP</span>AAIF presents
               </span>
-              <img className="feature__logo" src="/logos/agntcon.svg" alt="AGNTCon + MCPCon" />
+              <img className="feature__logo" src={asset('logos/agntcon.svg')} alt="AGNTCon + MCPCon" />
               <div className="feature__title">North America</div>
               <div className="feature__meta">April 28–29, 2027 · San Francisco</div>
             </div>
@@ -360,7 +363,7 @@ function EventsSlide(props) {
 function ThanksSlide(props) {
   return (
     <Chrome dark {...props}>
-      <img className="bg bg--swirl" src="/img/swirl.png" alt="" />
+      <img className="bg bg--swirl" src={asset('img/swirl.png')} alt="" />
       <div className="thanks">
         <div>
           <h2 className="thanks__big">Thank you</h2>

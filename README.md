@@ -28,3 +28,10 @@ Everything (fonts, logos, images) is bundled locally, so it works without venue 
 ## PDF backup
 
 Open the deck in Chrome, File > Print, Save as PDF (one slide per page).
+
+## Deploy
+
+Every push to `main` builds the deck and deploys it to GitHub Pages
+(`.github/workflows/deploy.yml`), at https://jaiakash.github.io/aaif-intro-talk/.
+
+One-time setup: in the repo, go to Settings > Pages and set **Source** to **GitHub Actions**.
