@@ -1,0 +1,30 @@
+# Introduction to AAIF: talk slides
+
+A 7-slide React deck for the "Introduction to Agentic AI Foundation (AAIF)" talk at
+AAIF Hyderabad #2 (AAIF × CNCF), 19 Dec 2026. The theme follows aaif.io.
+
+## Run
+
+```bash
+npm install
+npm run dev
+```
+
+## Present
+
+- Next: → ↓ Space Enter PageDown (works with clickers)
+- Back: ← ↑ PageUp
+- `F` toggles fullscreen, `Home` / `End` jump to first / last slide
+- The URL hash is the slide number, e.g. `#4`
+
+Everything (fonts, logos, images) is bundled locally, so it works without venue Wi-Fi.
+
+## Edit
+
+- `src/speaker.js`: your bio, photo and links for the "About me" slide
+- `src/slides.jsx`: all slide content
+- `src/index.css`: theme
+
+## PDF backup
+
+Open the deck in Chrome, File > Print, Save as PDF (one slide per page).
