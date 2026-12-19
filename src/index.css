@@ -179,24 +179,24 @@ body { background: #0b0b0b; color: var(--text); overflow: hidden; }
 
 /* ---------- co-organizers ---------- */
 .orgs { flex: 1; display: flex; flex-direction: column; justify-content: center; }
-.orgs__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 56px; }
+.orgs__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin-top: 40px; }
 .org {
-  display: grid; grid-template-columns: 300px 1fr; gap: 44px; align-items: center;
-  background: #fff; border: 1px solid var(--line); border-radius: 28px; padding: 36px;
+  display: flex; flex-direction: column;
+  background: #fff; border: 1px solid var(--line); border-radius: 26px; padding: 24px 24px 28px;
 }
 .org__photo {
-  position: relative; width: 300px; height: 360px; border-radius: 20px; overflow: hidden;
-  background: #000; box-shadow: 14px 14px 0 var(--orange);
+  position: relative; width: calc(100% - 12px); aspect-ratio: 1 / 0.92; border-radius: 18px; overflow: hidden;
+  background: #000; box-shadow: 12px 12px 0 var(--orange);
 }
-.org__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+.org__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
 .org__initials {
   display: grid; place-items: center; width: 100%; height: 100%;
-  font-size: 120px; font-weight: 600; color: #fff; letter-spacing: -0.02em;
+  font-size: 110px; font-weight: 600; color: #fff; letter-spacing: -0.02em;
 }
-.org__body { display: flex; flex-direction: column; align-items: flex-start; }
-.org h3 { font-size: 56px; font-weight: 500; line-height: 1.05; margin: 22px 0 14px; letter-spacing: -0.01em; }
-.org p { font-size: 27px; line-height: 1.4; color: #4a4a4a; }
-.org__links { display: flex; flex-direction: column; gap: 8px; margin-top: 28px; font-size: 22px; }
+.org__body { display: flex; flex-direction: column; align-items: flex-start; margin-top: 26px; flex: 1; }
+.org h3 { font-size: 38px; font-weight: 500; line-height: 1.1; margin: 16px 0 10px; letter-spacing: -0.01em; }
+.org p { font-size: 21px; line-height: 1.4; color: #4a4a4a; }
+.org__links { display: flex; flex-direction: column; gap: 6px; margin-top: auto; padding-top: 18px; font-size: 19px; }
 .org__links em { font-style: normal; font-weight: 600; color: var(--orange); margin-right: 8px; }
 
 /* ---------- 3. why ---------- */

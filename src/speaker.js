@@ -46,4 +46,19 @@ export const coOrganizers = [
       { label: 'GitHub', value: 'jayant99acharya' },
     ],
   },
+  {
+    name: 'Snehith Allamraju',
+    photo: 'img/snehith.jpg',
+    bio: 'Senior Director, Data Analytics Operations at Dun & Bradstreet',
+    links: [
+      { label: 'LinkedIn', value: 'in/snehithallamraju' },
+      { label: 'X', value: '@Watrutalkin' },
+    ],
+  },
+  {
+    name: 'Sagar Dashora',
+    photo: 'img/sagar.jpg',
+    bio: 'Engineering lead for enterprise GenAI platforms at JPMorgan Chase',
+    links: [{ label: 'LinkedIn', value: 'in/sagar-dashora' }],
+  },
 ]
